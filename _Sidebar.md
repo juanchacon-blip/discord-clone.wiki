@@ -4,4 +4,6 @@
 [Diagrana de clases](Diagrama-de-clases)
 
 [Diagrama Secuencias](Diagrama-Secuencias)
+
+[Diagrama entidad-relación (E-R)](Diagrama-entidad-relación-(E-R))
 ## MockUps
