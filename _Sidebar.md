@@ -1,5 +1,7 @@
 ## contexto
 [Contexto del trabajo](Contexto-del-trabajo)
+## Requerimientos no funcionales
+[Requerimientos no funcionales](Requerimientos-no-funcionales)
 ## Diagramas
 [Diagrana de clases](Diagrama-de-clases)
 
