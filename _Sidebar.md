@@ -7,6 +7,6 @@
 
 [Diagrama entidad-relación (E-R)](Diagrama-entidad-relación-(E-R))
 ## MockUps
-
+[UI Principal](Mockups)
 ## Herramientas que se utilizarán
 [Herramientas](Herramientas)
