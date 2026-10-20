@@ -14,3 +14,6 @@
 [UI Principal](UI-Principal)
 ## Herramientas que se utilizarán
 [Herramientas](Herramientas)
+
+##SCM
+[Plan de Gestión de la Configuración del Software (SCM)](Plan-de-Gestión-de-la-Configuración-del-Software-(SCM))
