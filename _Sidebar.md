@@ -15,5 +15,6 @@
 ## Herramientas que se utilizarán
 [Herramientas](Herramientas)
 
-##SCM
+## SCM
+
 [Plan de Gestión de la Configuración del Software (SCM)](Plan-de-Gestión-de-la-Configuración-del-Software-(SCM))
