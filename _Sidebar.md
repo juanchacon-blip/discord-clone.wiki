@@ -22,3 +22,7 @@
 ## Plan de Gestión de Riesgos
 
 [Plan de Gestión de Riesgos](Plan-de-Gestión-de-Riesgos)
+
+## Tareas de los Sprints
+
+[GitHub Projects](https://github.com/users/juanchacon-blip/projects/2)
