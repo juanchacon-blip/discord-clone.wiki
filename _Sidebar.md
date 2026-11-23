@@ -8,6 +8,7 @@
 [Diagrana de clases](Diagrama-de-clases)
 
 [Diagrama Secuencias](Diagrama-Secuencias)
+
 [Diagrama arquitectura de software](diagrama-arquitectura-de-software)
 
 [Diagrama entidad-relación (E-R)](Diagrama-entidad-relación-(E-R))
